@@ -5,4 +5,18 @@ graph TD;
     A-->C;
     B-->D;
     C-->D;
+
+Table follows {
+  following_user_id integer
+  followed_user_id integer
+  created_at timestamp 
+}
+
+Table users {
+  id integer [primary key]
+  username varchar
+  role varchar
+  created_at timestamp
+}
 ```
+
